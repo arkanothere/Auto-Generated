@@ -136,10 +136,6 @@ Tag:
 
 
 
-<img src="https://r34i.paheal-cdn.net/25/2d/252d527be0e6f28a8b652d3ec6358ce8" width="220">
-
-
-
 <img src="https://r34i.paheal-cdn.net/29/b6/29b605a1d829af876d5c94b6137cd8e6" width="220">
 
 
